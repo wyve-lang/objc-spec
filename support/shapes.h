@@ -1,0 +1,1 @@
+int cornersOf(int shape);

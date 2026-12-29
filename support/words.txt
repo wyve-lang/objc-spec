@@ -1,0 +1,11 @@
+# From clang 21.1.0 (llvmorg-21.1.0). The chapters have to speak of each.
+# TokenKinds.def: OBJC_AT_KEYWORD
+@class @compatibility_alias @defs @encode @end @implementation @interface @private @protected @protocol @public @selector @throw @try @catch @finally @synchronized @autoreleasepool @property @package @required @optional @synthesize @dynamic @import @available
+# TokenKinds.def: KEYOBJC
+__bridge __bridge_transfer __bridge_retained __bridge_retain __covariant __contravariant __kindof
+# ParseObjc.cpp: attributes of a property
+readonly assign unsafe_unretained readwrite retain strong copy nonatomic atomic weak getter setter nonnull nullable null_unspecified null_resettable direct
+# Attr.td: attributes that begin with objc_ or ns_
+objc_bridge objc_bridge_mutable objc_bridge_related ns_error_domain ns_returns_retained ns_returns_not_retained ns_returns_autoreleased ns_consumes_self ns_consumed objc_exception objc_method_family objc_independent_class objc_precise_lifetime objc_returns_inner_pointer objc_requires_super objc_root_class objc_nonlazy_class objc_subclassing_restricted objc_protocol_requires_explicit_implementation objc_designated_initializer objc_direct objc_direct_members objc_non_runtime_protocol objc_runtime_name objc_runtime_visible objc_class_stub objc_boxable objc_arc_weak_reference_unavailable objc_gc objc_ownership objc_requires_property_definitions objc_externally_retained
+# Features.def: __has_feature(…)
+objc_arr objc_arc objc_arc_fields objc_arc_weak objc_default_synthesize_properties objc_fixed_enum objc_instancetype objc_kindof objc_modules objc_nonfragile_abi objc_property_explicit_atomic objc_protocol_qualifier_mangling objc_weak_class objc_bool objc_subscripting objc_array_literals objc_dictionary_literals objc_boxed_expressions objc_boxed_nsvalue_expressions objc_bridge_id objc_bridge_id_on_typedefs objc_generics objc_generics_variance objc_class_property objc_c_static_assert objc_cxx_static_assert
